@@ -36,7 +36,9 @@ Dôvod neúčasti: -
 * > podobne pri skončení programu je detailnejšie napísať, čo sa urobí a v akom poradí (pred úplným vypnutím aplikácie sa najprv aplikácia odpojí zo servera,... atd.)
 
 6. riešenie klávesových skratiek a intervalov nastavovania jednotlivých nastaviteľných parametrov, ktoré boli doručené mailom
-* > 
+* > od zadávateľov bol doručený .rtf súbor, kde boli vypísané klávesové skratky a zároveň a intervaly hodnôt, ktoré sa môžu v jednotlivých príkazoch zadávať
+* > súbor sa nachádza v referenciách katalógu požiadaviek ako: PopisBackend.rtf 
+* > intervaly a hodnoty boli doplnené do katalógu požiadaviek a pri ostatných klávesových skratkách, kde nebola žiadna vstupná hodnota alebo interval, tak sa nepredpokladá žiaden ďalší vstup.
 
 7. skúška gradle projektu všetkými členmi
 * > všetci členovia si stiahli a vyskúšali pilotný projekt (gradle project) z branchu initial-setup
@@ -46,8 +48,9 @@ Dôvod neúčasti: -
 8. konzultovanie postupu pri rozdeľovaní úloh 
 * > riešenie ďalšieho postupu formou delenia úloh
 * > Daniel: dokončenie 1/2 časti katalógu (3 kapitola zoznam požiadaviek)
-* > Daniel: dokončenie 1/2 časti katalógu (3 kapitola zoznam požiadaviek)
-* > Daniel: dokončenie 1/2 časti katalógu (3 kapitola zoznam požiadaviek)
+* > Andrej: dokončenie 2/2 časti katalógu (3 kapitola zoznam požiadaviek)
+* > Miloš: dokončenie časti katalógu (1 kapitola Úvod) a všeobecné požiadavky (3 kapitola)
+* > Vladislav: dokončenie časti katalógu (2 kapitola opis) a práca s gradle projectom (knižnice,...)
 
 9. tvorba ďalších otázok na zadávateľa a stretnutie
-* >
+* > !! každý člen týmu si pripraví otázky a budú doplnené do ďalšej zápisnice + následne prezentované na stretnutí so zadávateľmi 
