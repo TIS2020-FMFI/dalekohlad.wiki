@@ -6,4 +6,5 @@ Dátum: 20.10.2020 xx:xx
 
 Dôvod neúčasti: -
 
-* Objasnenie úloh pri vypracovávaní návrhu: kto má popisovať využité technológie a cieľové prostredie nasadenia do prevádzky?
+1.  Objasnenie úloh pri vypracovávaní návrhu: kto má popisovať využité technológie a cieľové prostredie nasadenia do prevádzky?
+2.  
