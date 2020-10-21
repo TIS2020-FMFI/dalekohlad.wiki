@@ -22,6 +22,7 @@ Dôvod neúčasti: -
 4. Ďalšie otázky na zadávateľa.
 * Aké sú jednotlivé nastaviteľné typy parametrov? (módy kamery, typ kamery, atd..)?
 * Čo sa týka návrhu, akú farbu preferujete ? Z predošlej konzolovej aplikácie sme videli "dark mode". Chcete v tomto duchu aj novú apk? (lepšia čitateľnosť v noci, keďže tmavé farby "netahaju" oči a nie sú príliš agresívne za tmy.)
+* Aká veria Javy beží na vašich počítačoch?
 
 5. Stretnutie so zadávateľom/-mi.
 * tento týždeň sa majú ozvať zadávatelia s konkrétnym dátumom stretnutia. Dátum mal byť určený už minulý týždeň, ale z dôvodu vyťaženosti na strane zadávateľov sa stretnutie odložilo.
