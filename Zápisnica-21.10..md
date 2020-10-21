@@ -33,4 +33,4 @@ Dôvod neúčasti: -
 
 7. Rozdelenie GUI na moduly
 * prva implementacia
-* v buducnosti by vsetky mohli obsahovat dalsiu metodu, ktora by zbierala zadavane udaje, zavisi implementacie serveru zadavatela
+* v buducnosti by vsetky mohli obsahovat dalsiu metodu, ktora by zbierala zadavane udaje, zavisi od implementacie serveru zadavatela
