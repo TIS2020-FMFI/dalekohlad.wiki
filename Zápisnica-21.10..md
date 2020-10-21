@@ -30,7 +30,7 @@ Dôvod neúčasti: -
 * k dnešnému dňu (21.10.) neprišila zatiaľ žiadna odpoveď s konkrétnym termínom.
 
 6. Návrh UI
-* prezeranie prvej verzie cvicneho UI navrhu (z issue)
+* prebrali sa detaily prvej verzie UI navrhu (z issue) 
 
 7. Rozdelenie GUI na moduly
 * prva implementacia - https://github.com/TIS2020-FMFI/dalekohlad/pull/23
