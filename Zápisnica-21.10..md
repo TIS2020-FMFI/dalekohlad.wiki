@@ -32,5 +32,8 @@ Dôvod neúčasti: -
 * prezeranie prvej verzie cvicneho UI navrhu (z issue)
 
 7. Rozdelenie GUI na moduly
-* prva implementacia
+* prva implementacia - https://github.com/TIS2020-FMFI/dalekohlad/pull/23
 * v buducnosti by vsetky mohli obsahovat dalsiu metodu, ktora by zbierala zadavane udaje, zavisi od implementacie serveru zadavatela
+
+8. Zamedzenie spustenia viacerych ako jednej instancie
+* implementovane v https://github.com/TIS2020-FMFI/dalekohlad/pull/23
