@@ -6,7 +6,7 @@ Dátum: 21.10.2020 16:00
 
 Dôvod neúčasti: -
 
-1.  Rozdelenie úloh pri návrhu.
+1.  Rozdelenie úloh pri [návrhu](https://liveuniba-my.sharepoint.com/:w:/r/personal/uriga3_uniba_sk/_layouts/15/Doc.aspx?sourcedoc=%7B13970027-301E-49B9-A787-CD4889DAF45D%7D&file=N%C3%A1vrh%20rie%C5%A1enia.docx&action=default&mobileredirect=true).
 * Daniel: Návrh použivateľského rozhrania
 * Vladislav: Špecifikácia vonkajších interface-ov
 * Miloš: Návrh implementácie 1/2
