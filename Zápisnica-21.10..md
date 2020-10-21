@@ -30,3 +30,7 @@ Dôvod neúčasti: -
 
 6. Návrh UI
 * prezeranie prvej verzie cvicneho UI navrhu (z issue)
+
+7. Rozdelenie GUI na moduly
+* prva implementacia
+* v buducnosti by vsetky mohli obsahovat dalsiu metodu, ktora by zbierala zadavane udaje, zavisi implementacie serveru zadavatela
