@@ -24,8 +24,10 @@ Dôvod neúčasti: -
 * Aké sú jednotlivé nastaviteľné typy parametrov? (módy kamery, typ kamery, atd..)?
 * Čo sa týka návrhu, akú farbu preferujete ? Z predošlej konzolovej aplikácie sme videli "dark mode". Chcete v tomto duchu aj novú apk? (lepšia čitateľnosť v noci, keďže tmavé farby "netahaju" oči a nie sú príliš agresívne za tmy.)
 * Aká verzia Javy beží na vašich počítačoch?
-* Chceli by ste podporovat viacere rezimy komunikacie smerom k nam alebo iba 1 uz spominany, ktory by sa mal periodicky opakovat kazdych 60ms?
+* Chceli by ste podporovať viaceré režimy komunikácie smerom k nám alebo iba 1 už spomínany, ktorý by sa mal periodicky opakovať každých 60ms?
 * Nebolo by jednoduchšie keby sa aj z našej strany odosielal JSON s danými nastaveniami?
+* trváte na všetkých pôvodných klávesových skratkách?
+* boli by sta za takúto funkcionalitu: každý príkaz sa hneď nevykoná, môžeme zadať viac príkazov ktoré potom naraz potvrdíme a odošleme, napr nejakým tlačidlom submit?
 
 5. Stretnutie so zadávateľom/-mi.
 * tento týždeň sa majú ozvať zadávatelia s konkrétnym dátumom stretnutia. Dátum mal byť určený už minulý týždeň, ale z dôvodu vyťaženosti na strane zadávateľov sa stretnutie odložilo.
