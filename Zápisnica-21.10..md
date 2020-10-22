@@ -18,6 +18,7 @@ Dôvod neúčasti: -
 * riešenie: nie, a ak to bude potrebné tak sa odkázať do bodu A) podrobná špecifikácia vonkajších interfejsov - ak aplikácia komunikuje s inými aplikáciami, súbormi, zariadeniami - tieto musia byť jasne a podrobne definované
 
 3.  Katalóg požiadaviek. Úpravy bodov z predošlého stretnutia.
+* viď. katalóg požiadaviek (komentáre)
 
 4. Ďalšie otázky na zadávateľa.
 * Aké sú jednotlivé nastaviteľné typy parametrov? (módy kamery, typ kamery, atd..)?
@@ -30,9 +31,16 @@ Dôvod neúčasti: -
 * tento týždeň sa majú ozvať zadávatelia s konkrétnym dátumom stretnutia. Dátum mal byť určený už minulý týždeň, ale z dôvodu vyťaženosti na strane zadávateľov sa stretnutie odložilo.
 * na stretnutí sa budú preberať otázky (viď. hore ↑) a zároveň majú doručiť okomentovaný JSON súbor a emulátor.
 * k dnešnému dňu (21.10.) neprišila zatiaľ žiadna odpoveď s konkrétnym termínom.
+* UPDATE: 21.10 večer nam bol dorucený mail ohľadom stretnutia, ktoré sa bude konať v piatok (23.10) o 10:00 !
 
 6. Návrh UI
 * prebrali sa detaily prvej verzie UI navrhu (z issue) 
+* odsúhlasenie rozdelenie na dane časti (viď návrh)
+* odsuhlasenie button-ov a input-field-ov pod každým z blokov (viď. návrh)
+* odsúhlasenie grafického semaforu a grafického zobrazenia pripojenia na server (viď. návrh)
+* je potrebné zmenšiť bloky a vložiť posledný z blokov TARGET
+* klávesové skratky nebudú priamo v aplikácii, ale budú priložené v materiáloch, resp. návod na obsluhu
+* 3 grafické okná (grafika1,grafika2,grafika3) momentálne nie sú navrhnuté
 
 7. Rozdelenie GUI na moduly
 * prva implementacia - https://github.com/TIS2020-FMFI/dalekohlad/pull/23
