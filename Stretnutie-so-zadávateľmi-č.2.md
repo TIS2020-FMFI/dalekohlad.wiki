@@ -1,5 +1,5 @@
-Stretnutie: 23.10.2020 o 10:00
-Účasť: všetci
+Stretnutie: 23.10.2020 o 10:00;
+Účasť: všetci;
 Dôvod neúčasti: -
 
 1. Typ snímky v bloku Camera
