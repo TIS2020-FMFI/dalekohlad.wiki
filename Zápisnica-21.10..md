@@ -28,6 +28,7 @@ Dôvod neúčasti: -
 * Nebolo by jednoduchšie keby sa aj z našej strany odosielal JSON s danými nastaveniami?
 * trváte na všetkých pôvodných klávesových skratkách?
 * boli by sta za takúto funkcionalitu: každý príkaz sa hneď nevykoná, môžeme zadať viac príkazov ktoré potom naraz potvrdíme a odošleme, napr nejakým tlačidlom submit?
+* Ako často sa mení FITS snímka? Mení sa aj cesta alebo sa prepisuje pôvodna?
 
 5. Stretnutie so zadávateľom/-mi.
 * tento týždeň sa majú ozvať zadávatelia s konkrétnym dátumom stretnutia. Dátum mal byť určený už minulý týždeň, ale z dôvodu vyťaženosti na strane zadávateľov sa stretnutie odložilo.
