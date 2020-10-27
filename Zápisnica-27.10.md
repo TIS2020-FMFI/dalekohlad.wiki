@@ -26,3 +26,7 @@
 5. Odosielanie skupiny príkazov
 * keďže odosielanie skupiny zadaných príkazov nie je momentálne schválené, ale malo sa to prekonzultovať medzi zadávateľmi, zatiaľ zaujmeme postoj odosielania samostatných príkazov (ako v predošlej apk)
 * v prípade, že nám príde konkrétna požiadavka, kde bude jasne definované, že chcú odosielať určité skupiny príkazov, zakomponujeme to do riešenia
+
+6. Otázky na zadávateľa
+* Aký je výsledok konzultácie ohľadom odosielania skupiny príkazov?
+* Aký je priebeh tvorby okomentovaného JSON a Emulátora? Nie je veľmi možné bez týchto 2 požiadaviek začať programovať.
