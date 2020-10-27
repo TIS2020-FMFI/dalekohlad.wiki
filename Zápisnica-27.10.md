@@ -1,10 +1,16 @@
 # Zápisnica
-## Dátum: 27.10.2020 o 13:00
-## Účasť: Daniel,Vladislav,Miloš
-## Dôvod neúčasti: Andrej-technické problémy
+### Dátum: 27.10.2020 o 13:00
+### Účasť: Daniel,Vladislav,Miloš
+### Dôvod neúčasti: Andrej-technické problémy
 
 1. Rozdelenie ďalších úloh:
+* Daniel:
+* Miloš:
+* Vladislav:
+* Andrej:
 
-2.
+2. Ďalší postup práce
+*
 
-3.
+3. Konzultovanie branch - dev01
+*
