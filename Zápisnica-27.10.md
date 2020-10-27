@@ -9,4 +9,13 @@
 * Vladislav:
 * Andrej:
 
+2. Konzultovanie branch - dev01
+* PLS DOPISAT 
+
+3. Materiály
+* preberali sme potrebné materiály na prácu, kt. neboli doručené - JSON & Emulátor
+* zhodli sme sa, že dáme návrh na naše vlastné vyhotovenie formátu súborov
+* oba súbory sú potrebné na začatie písania kódu - preberieme na ďalšom stretnutí s cvičiacim
+
+
 
