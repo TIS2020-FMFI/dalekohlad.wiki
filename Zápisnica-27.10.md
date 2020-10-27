@@ -17,5 +17,12 @@
 * zhodli sme sa, že dáme návrh na naše vlastné vyhotovenie formátu súborov
 * oba súbory sú potrebné na začatie písania kódu - preberieme na ďalšom stretnutí s cvičiacim
 
+4. Návrh GUI
+* prešli sme si návrh používateľského rozhrania na moqup-e (viď. issues - https://app.moqups.com/pZfH0whacO/view/page/ad64222d5)
+* zhodli sme sa na výmene check boxov za buttony
+* pridanie okna, v ktorom sa zobrazí posledne vykonaná operácia
+* čo sa týka klávesových skratiek, dohodli sme sa, že po stlačení určitej klávesovej skratky, ktorá v zápätí očakáva vstupnú hodnotu, použijeme focus na polia v GUI - to znamená, že napr. po stlačení ↑ a napísaní hodnoty napr. 1200 sa daná hodnota napíše do input-fieldu v GUI (z dôvodu prehľadnosti a lepšej využiteľnosti)
 
-
+5. Odosielanie skupiny príkazov
+* keďže odosielanie skupiny zadaných príkazov nie je momentálne schválené, ale malo sa to prekonzultovať medzi zadávateľmi, zatiaľ zaujmeme postoj odosielania samostatných príkazov (ako v predošlej apk)
+* v prípade, že nám príde konkrétna požiadavka, kde bude jasne definované, že chcú odosielať určité skupiny príkazov, zakomponujeme to do riešenia
