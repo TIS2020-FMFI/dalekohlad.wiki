@@ -4,13 +4,9 @@
 ### Dôvod neúčasti: Andrej-technické problémy
 
 1. Rozdelenie ďalších úloh:
-* Daniel:
+* Daniel: Úprava katalógu, dokončenie návrhu používateľského rozhrania a zapracovanie nových bodov, odoslanie návrhu zadávateľom
 * Miloš: Úprava katalógu, vytvoriť sekvenčný diagram
 * Vladislav:
 * Andrej:
 
-2. Ďalší postup práce
-*
 
-3. Konzultovanie branch - dev01
-*
