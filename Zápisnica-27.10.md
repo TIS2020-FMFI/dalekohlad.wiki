@@ -5,7 +5,7 @@
 
 1. Rozdelenie ďalších úloh:
 * Daniel:
-* Miloš:
+* Miloš: Úprava katalógu, vytvoriť sekvenčný diagram
 * Vladislav:
 * Andrej:
 
