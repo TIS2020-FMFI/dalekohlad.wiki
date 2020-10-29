@@ -5,12 +5,12 @@
 
 1. Rozdelenie ďalších úloh:
 * Daniel: Úprava katalógu, dokončenie návrhu používateľského rozhrania a zapracovanie nových bodov, odoslanie návrhu zadávateľom
-* Miloš: Úprava katalógu, vytvoriť sekvenčný diagram
-* Vladislav:
-* Andrej:
+* Miloš: Úprava katalógu, prichystať štrktúru dokumentu návrhu sw, vytvoriť sekvenčný diagram
+* Vladislav: Úprava katalógu, prerobenie spracovávania vstupu z klávesnice
+* Andrej: Úprava katalógu,
 
 2. Konzultovanie branch - dev01
-* PLS DOPISAT 
+* Miloš spravil prvú verziu spracovávania vstupu z klávesnice. Konzultovali sme dôsledky takéhoto spracovania a došli k tomu, že pri rozdelení na moduly aké máme navrhnuté bude lepšie rozdeliť spracovávanie vstupu modulom. Túto úpravú spraví Vladislav 
 
 3. Materiály
 * preberali sme potrebné materiály na prácu, kt. neboli doručené - JSON & Emulátor
