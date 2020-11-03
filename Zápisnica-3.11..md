@@ -23,7 +23,7 @@
 * do návrhu boli pridané 2 rozdielne návrhy grafického zobrazenia, klávesové skratky a 
 
 3. Rozdelenie apk na komponenty
-* Systém sa bude skladať z veľkého komponentu GUIModels, Communication, InputHandling a LockInstance. Kompontent GUIModels bude obsahovať komponenty Axis, Camera, Doom, Target, Filterwheel, AxisGraphic, DoomGraphic.
+* Systém sa bude skladať z veľkého komponentu GUIModels, Communication, InputHandling a LockInstance. Kompontent GUIModels bude obsahovať komponenty Axis, Camera, Doom, Target, Filterwheel, AxisGraphic, DoomGraphic, Shortcuts, LastFrame, ApplicationState.
 
 4. Feedback od zadávateľov
 * 
