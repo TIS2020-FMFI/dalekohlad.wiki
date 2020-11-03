@@ -23,7 +23,7 @@
 * do návrhu boli pridané 2 rozdielne návrhy grafického zobrazenia, klávesové skratky a 
 
 3. Rozdelenie apk na komponenty
-*
+* Samotné GUI bude rozdelené na komponenty podľa modulov
 
 4. Feedback od zadávateľov
-* 
+* Systém sa bude skladať z veľkého komponentu Modules, Communication, InputHandling a LockInstance. Kompontent Modules bude obsahovať komponenty 
