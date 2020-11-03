@@ -20,5 +20,10 @@
 * Miloš:
 
 2. Návrh používateľského rozhrania
+* do návrhu boli pridané 2 rozdielne návrhy grafického zobrazenia, klávesové skratky a 
+
+3. Rozdelenie apk na komponenty
 *
 
+4. Feedback od zadávateľov
+* 
