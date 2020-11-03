@@ -26,4 +26,4 @@
 * Samotné GUI bude rozdelené na komponenty podľa modulov
 
 4. Feedback od zadávateľov
-* Systém sa bude skladať z veľkého komponentu Modules, Communication, InputHandling a LockInstance. Kompontent Modules bude obsahovať komponenty 
+* Systém sa bude skladať z veľkého komponentu GUIModels, Communication, InputHandling a LockInstance. Kompontent GUIModels bude obsahovať komponenty Axis, Camera, Doom, Target, Filterwheel
