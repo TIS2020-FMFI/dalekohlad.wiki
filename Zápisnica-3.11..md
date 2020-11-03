@@ -3,7 +3,22 @@
 ### Účasť: Daniel,Vladislav,Miloš, Andrej
 ### Dôvod neúčasti: -
 
+
 ### Agenda:
+1. Rozdelenie ďalších úloh
+2. Návrh používateľského rozhrania 
+3. Rozdelenie apk na komponenty
+4. Feedback od zadávateľov
 
 
 ### Riešenia:
+
+1. Rozdelenie ďalších úloh
+* Daniel:
+* Andrej:
+* Vladislav:
+* Miloš:
+
+2. Návrh používateľského rozhrania
+*
+
