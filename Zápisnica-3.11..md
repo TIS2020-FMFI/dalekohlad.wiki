@@ -17,7 +17,7 @@
 * Daniel: návrh používateľského rozhrania, dokument návrh, vykresľovanie grafík - logika 
 * Andrej: screen layout, uml component diagram
 * Vladislav:
-* Miloš:
+* Miloš: sekvenčný diagram, rozdelenie modulov
 
 2. Návrh používateľského rozhrania
 * do návrhu boli pridané 2 rozdielne návrhy grafického zobrazenia, klávesové skratky a notifikácie.
