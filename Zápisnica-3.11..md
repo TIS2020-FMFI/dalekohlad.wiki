@@ -14,7 +14,7 @@
 ### Riešenia:
 
 1. Rozdelenie ďalších úloh
-* Daniel: 
+* Daniel: návrh používateľského rozhrania, dokument návrh, vykresľovanie grafík - logika 
 * Andrej: screen layout, uml component diagram
 * Vladislav:
 * Miloš:
