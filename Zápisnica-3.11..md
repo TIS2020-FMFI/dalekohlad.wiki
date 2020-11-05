@@ -15,7 +15,7 @@
 
 1. Rozdelenie ďalších úloh
 * Daniel: 
-* Andrej:
+* Andrej: screen layout, uml component diagram
 * Vladislav:
 * Miloš:
 
