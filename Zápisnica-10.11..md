@@ -16,7 +16,7 @@
 * Daniel: vyriešená časť návrhu používateľského rozhrania, doplnený dokument Návrh o časť použ.rozhrania, vymyslená logika vykresľovania grafík
 * Andrej: TO DO!
 * Vladislav: TO DO!
-* Miloš: TO DO!
+* Miloš: Nakreslený a podľa spätnej väzby upravený sekvenenčný diagram, v dokumente Návrh napísana kapitola o rozdelení na moduly
 
 1. Diskusia k mailu od zadávateľa ku Katalógu požiadaviek
 > Pri RA a DE (rektascenzii a deklinacii) budeme tiež používať funkciu "Go to". To je funkcia, kedy užívateľ zadá súradnice RA a DE kam by chcel ísť a následne náš program vypočíta na základe súčasnej polohy ako rýchlo a ako dlho sa ma hýbať v RA a DE, potom daný pohyb vykoná a dostane sa sám na požadovanú polohu. RA sa zadáva dvoma sposobmi, cez hodiny vo formáte HH:MM:SS.S (1 hodina = 15 stupňov), alebo stupňoch DD.DDD. Podobne to je pri DE, tá však len v stupňoch, teda buď DD:MM:SS.S, alebo DD.DDDD. 
@@ -46,4 +46,4 @@
 * Daniel: finalizácia návrhu použi.rozhrania, mail zadávateľom ohľadom stretnutia a konzultácie
 * Andrej: TO DO!
 * Vladislav: TO DO!
-* Miloš: TO DO!
+* Miloš: úprava katalógu požiadaviek podľa spätnej väzby od zadávateľa
