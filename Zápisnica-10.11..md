@@ -15,7 +15,7 @@
 0. Riešenie minulých úloh
 * Daniel: vyriešená časť návrhu používateľského rozhrania, doplnený dokument Návrh o časť použ.rozhrania, vymyslená logika vykresľovania grafík
 * Andrej: pokračovanie v screen layout
-* Vladislav: TO DO!
+* Vladislav: práca na module [Communication](https://github.com/TIS2020-FMFI/dalekohlad/pull/30); refaktorizácia a dokumentácia kódu; vypracovanie testu modulu Communication, ktorý môže byť rozšírený a zatiaľ používaný ako "emulátor", ktorý nám stále nebol dodaný
 * Miloš: Nakreslený a podľa spätnej väzby upravený sekvenenčný diagram, v dokumente Návrh napísana kapitola o rozdelení na moduly
 
 1. Diskusia k mailu od zadávateľa ku Katalógu požiadaviek
