@@ -14,7 +14,7 @@
 ### Riešenie:
 0. Riešenie minulých úloh
 * Daniel: vyriešená časť návrhu používateľského rozhrania, doplnený dokument Návrh o časť použ.rozhrania, vymyslená logika vykresľovania grafík
-* Andrej: TO DO!
+* Andrej: pokračovanie v screen layout
 * Vladislav: TO DO!
 * Miloš: Nakreslený a podľa spätnej väzby upravený sekvenenčný diagram, v dokumente Návrh napísana kapitola o rozdelení na moduly
 
