@@ -40,10 +40,10 @@
 * bude fixná veľkosť okna na 1200/700 px
 
 3. Rozdelenie na moduly
-* TO DO! 
+* Rozdelenie modulov prezentované v Návrhu bolo schválené 
 
 4. Rozdelenie úloh
 * Daniel: finalizácia návrhu použi.rozhrania, mail zadávateľom ohľadom stretnutia a konzultácie
 * Andrej: TO DO!
 * Vladislav: TO DO!
-* Miloš: úprava katalógu požiadaviek podľa spätnej väzby od zadávateľa
+* Miloš: úprava katalógu požiadaviek podľa spätnej väzby od zadávateľa, implementácia zobrazovania FITS snímky
