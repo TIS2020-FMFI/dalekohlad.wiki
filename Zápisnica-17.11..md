@@ -6,9 +6,9 @@
 
 ### Agenda:
 0. Riešenie minulých úloh
-1. 
-2. 
-3. 
+1. Katalóg požiadaviek
+2. Návrh - dokument
+3. Emulátor
 4. Rozdelenie úloh
 
 ### Riešenie:
@@ -19,11 +19,11 @@
 * Miloš: 
 * Andrej: 
 
-1. 
+1. Katalóg požiadaviek
 
-2. 
+2. Návrh - dokument
 
-3. 
+3. Emulátor
 
 4. Rozdelenie úloh
 * Daniel:
