@@ -20,6 +20,8 @@
 * Andrej: 
 
 1. Katalóg požiadaviek
+* katalóg bol schválený bez pripomienok
+* uzatvorili sme tvorbu katalógu požiadaviek a zatvorili issue
 
 2. Návrh - dokument
 
