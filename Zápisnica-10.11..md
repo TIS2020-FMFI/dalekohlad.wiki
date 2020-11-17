@@ -44,6 +44,6 @@
 
 4. Rozdelenie úloh
 * Daniel: finalizácia návrhu použi.rozhrania, mail zadávateľom ohľadom stretnutia a konzultácie
-* Andrej: TO DO!
+* Andrej: pokračovanie v screen layout
 * Vladislav: TO DO!
 * Miloš: úprava katalógu požiadaviek podľa spätnej väzby od zadávateľa, implementácia zobrazovania FITS snímky
