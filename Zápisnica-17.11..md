@@ -14,7 +14,7 @@
 ### Riešenie:
 
 0. Riešenie minulých úloh
-* Daniel:
+* Daniel: finalizácia návrhu použi.rozhrania, dopísanie kapitoly dokumente návrhu, mail zadávateľom ohľadom stretnutia a konzultácie bol odoslaný a stretnutie sa konalo
 * Vladislav: 
 * Miloš: 
 * Andrej: 
