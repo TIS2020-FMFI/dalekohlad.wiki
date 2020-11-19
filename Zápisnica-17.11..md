@@ -35,6 +35,6 @@
 
 4. Rozdelenie úloh
 * Daniel: implementácia (programovanie) blokov Target & Axis(Polar & Declination axis); prepísanie návrhu (document) podľa nového použ.rozhrania
-* Vladislav: 
+* Vladislav: prepisat komponent Communication podla prijateho emulatora, vyriesit https://github.com/TIS2020-FMFI/dalekohlad/issues/33
 * Miloš: Implementácia zobrazovania FITS snímky, finalizácia návrhu
 * Andrej: vygenerovať class diagram,
