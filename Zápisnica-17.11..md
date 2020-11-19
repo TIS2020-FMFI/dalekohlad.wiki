@@ -15,7 +15,7 @@
 
 0. Riešenie minulých úloh
 * Daniel: finalizácia návrhu použi.rozhrania, dopísanie kapitoly dokumente návrhu, mail zadávateľom ohľadom stretnutia a konzultácie bol odoslaný a stretnutie sa konalo
-* Vladislav: 
+* Vladislav: spracovanie kodu emulatoru a napisanie specifikacie vonkajsich interface-ov, implementacia komponentu, ktory spaja vsetko dokopy a odbremenenuje Main, vytvorenie dalsich uloh v issues
 * Miloš: úprava katalógu požiadaviek, implementácia zobrazovania poslednej snímky
 * Andrej: 
 
