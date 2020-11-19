@@ -24,11 +24,17 @@
 * uzatvorili sme tvorbu katalógu požiadaviek a zatvorili issue
 
 2. Návrh - dokument
+* návrh implementácie (diagramy) sú fajn aj schválené, okrem class diagramu (triedny diagram). Ten nebude ručne kreslený, ale bude vygenerovaný v prog. prostredí
+* návrh GUI - schválený. Treba len upraviť grafiku smerovania kupoly a štrbiny do 1 oknienka
+* špecifikácia vonk.interfacee-ov - može byť. Rozdelené na FE a BE (frontend a backend) a popísaná forma komunikácie
+* úvod dokumentu prezretý a schválený
+* Sumár: Dokument "Návrh" je takmer kompletný. Chýba len Class diagram (vygenerovateľný)
 
 3. Emulátor
+*
 
 4. Rozdelenie úloh
-* Daniel:
+* Daniel: implementácia (programovanie) blokov Target & Axis(Polar & Declination axis); prepísanie návrhu (document) podľa nového použ.rozhrania
 * Vladislav: 
 * Miloš: 
 * Andrej: 
