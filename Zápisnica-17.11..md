@@ -37,4 +37,4 @@
 * Daniel: implementácia (programovanie) blokov Target & Axis(Polar & Declination axis); prepísanie návrhu (document) podľa nového použ.rozhrania
 * Vladislav: 
 * Miloš: Implementácia zobrazovania FITS snímky, finalizácia návrhu
-* Andrej: 
+* Andrej: vygenerovať class diagram,
