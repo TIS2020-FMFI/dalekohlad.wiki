@@ -16,7 +16,7 @@
 0. Riešenie minulých úloh
 * Daniel: finalizácia návrhu použi.rozhrania, dopísanie kapitoly dokumente návrhu, mail zadávateľom ohľadom stretnutia a konzultácie bol odoslaný a stretnutie sa konalo
 * Vladislav: 
-* Miloš: 
+* Miloš: úprava katalógu požiadaviek, implementácia zobrazovania poslednej snímky
 * Andrej: 
 
 1. Katalóg požiadaviek
@@ -36,5 +36,5 @@
 4. Rozdelenie úloh
 * Daniel: implementácia (programovanie) blokov Target & Axis(Polar & Declination axis); prepísanie návrhu (document) podľa nového použ.rozhrania
 * Vladislav: 
-* Miloš: 
+* Miloš: Implementácia zobrazovania FITS snímky, finalizácia návrhu
 * Andrej: 
