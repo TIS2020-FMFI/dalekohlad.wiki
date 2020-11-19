@@ -31,7 +31,8 @@
 * Sumár: Dokument "Návrh" je takmer kompletný. Chýba len Class diagram (vygenerovateľný)
 
 3. Emulátor
-*
+* emulátor bol doručený od zadávateľov
+* je potrebné zapísať do návrhu (dokument) - tabuľka, ktorá bude zobrazovať kódy (odosielanie), čo daný kód robí (jeho funkcionalita), argumenty (počet argumentov a ich jednoznačný popis), informácia, či sa daný kód používa (true/false)
 
 4. Rozdelenie úloh
 * Daniel: implementácia (programovanie) blokov Target & Axis(Polar & Declination axis); prepísanie návrhu (document) podľa nového použ.rozhrania
