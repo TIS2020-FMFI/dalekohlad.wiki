@@ -32,7 +32,7 @@
 * zhodli sme sa, že vieme iba o malom množstve situácii, kedy aplikácia vyhadzuje warningy, ktoré možno akceptovať
 
 4. Rozdelenie úloh
-* Daniel: 
+* Daniel: implementácia modulov Axis a Target (posielanie a upade udajov)
 * Vladislav: 
 * Miloš: Vytvorenie testovacích scenárov, implementácia Others
 * Andrej: 
