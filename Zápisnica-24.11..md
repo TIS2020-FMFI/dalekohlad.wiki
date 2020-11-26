@@ -33,6 +33,6 @@
 
 4. Rozdelenie úloh
 * Daniel: implementácia modulov Axis a Target (posielanie a upade udajov)
-* Vladislav: 
+* Vladislav: praca na module Communication
 * Miloš: Vytvorenie testovacích scenárov, implementácia Others
-* Andrej: implementácia modulov Camera, Dome, Filterwheel
+* Andrej: 
