@@ -35,4 +35,4 @@
 * Daniel: implementácia modulov Axis a Target (posielanie a upade udajov)
 * Vladislav: 
 * Miloš: Vytvorenie testovacích scenárov, implementácia Others
-* Andrej: 
+* Andrej: implementácia modulov Camera, Dome, Filterwheel
