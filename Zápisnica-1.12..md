@@ -12,15 +12,28 @@
 4. Modul Graphics
 5. Rozdelenie úloh
 
+### Agenda:
 0. Riešenie minulých úloh
-*
+* Daniel:
+* Vladislav:
+* Miloš:
+* Andrej:
+
 1. Funkcia GoTo
 *
+
 2. Leapsec,p,T
 *
+
 3. Otazka na zadávateľa
 *
+
 4. Modul Graphics
 *
+
 5. Rozdelenie úloh
-*
+* Daniel:
+* Vladislav:
+* Miloš:
+* Andrej:
+
