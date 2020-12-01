@@ -14,13 +14,16 @@
 
 ### Agenda:
 0. Riešenie minulých úloh
-* Daniel:
+* Daniel: finalizácia implementácie blokov Target a Axis
 * Vladislav:
 * Miloš:
 * Andrej:
 
 1. Funkcia GoTo
-*
+* v aplikácii sa na starej kontrolnej jednotke používala funkcia GoTo s 2 vstupnými hodnotami a to typu double
+* nová funkcia GoTo bude brat vstupné údaje ako string a to vo formáte: HH:MM:SS.S alebo DD.DDD
+* stará funkcia GoTo zaniká a nahradí ju nová v bloku Target
+* nová funkcia momentálne nie je v emulátore ani v BE
 
 2. Leapsec,p,T
 *
@@ -29,10 +32,11 @@
 *
 
 4. Modul Graphics
-*
+* je potrebné vytvoriť modul Graphics v kode
+* jeho súčasťou budú 2 grafiky a to : sklon nad horizontom (0°-90°) spolu s validáciou podľa Elevation & smerovanie ďalekohľadu a štrbiny kupoly podľa azimuth
 
 5. Rozdelenie úloh
-* Daniel:
+* Daniel: Implementácia modulu Graphics (smerovanie kupoly a dalekhladu + sklon nad horizontom)
 * Vladislav:
 * Miloš:
 * Andrej:
