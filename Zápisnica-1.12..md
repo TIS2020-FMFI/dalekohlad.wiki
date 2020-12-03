@@ -29,7 +29,8 @@
 *
 
 3. Otazka na zadávateľa
-*
+*Vo vašej konzolovej aplikácii sa nezobrazovala posledná snímka, preto predpokladám, že sa cesta k nej doposiaľ neposielala (ako tomu nasvedčuje emulátor). Môžme sa dohodnúť, že v novej verzii sa bude v JSONe posielať aj cesta a to pod id napr. "FITSpath"?
+*Z poslaného súboru Backend_Time.txt neviem zistiť, pod akým ID v JSONe sú uložené leapsec, p a T. Napr. UTC time je podľa emulátora posielané s id "TIMEUTC". Niečo podobné potrebujem pre tieto premenné. Vieme to nájsť, prípadne doplniť?
 
 4. Modul Graphics
 * je potrebné vytvoriť modul Graphics v kode
