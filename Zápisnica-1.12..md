@@ -26,7 +26,7 @@
 * nová funkcia momentálne nie je v emulátore ani v BE
 
 2. Leapsec,p,T
-*
+* TO DO
 
 3. Otazka na zadávateľa
 * Vo vašej konzolovej aplikácii sa nezobrazovala posledná snímka, preto predpokladám, že sa cesta k nej doposiaľ neposielala (ako tomu nasvedčuje emulátor). Môžme sa dohodnúť, že v novej verzii sa bude v JSONe posielať aj cesta a to pod id napr. "FITSpath"?
