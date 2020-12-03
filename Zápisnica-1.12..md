@@ -36,7 +36,7 @@
 * jeho súčasťou budú 2 grafiky a to : sklon nad horizontom (0°-90°) spolu s validáciou podľa Elevation & smerovanie ďalekohľadu a štrbiny kupoly podľa azimuth
 
 5. Rozdelenie úloh
-* Daniel: Implementácia modulu Graphics (smerovanie kupoly a dalekhladu + sklon nad horizontom)
+* Daniel: Implementácia modulu Graphics (smerovanie kupoly a dalekhladu + sklon nad horizontom); Refaktorovanie Axis and Target 
 * Vladislav:
 * Miloš:
 * Andrej:
