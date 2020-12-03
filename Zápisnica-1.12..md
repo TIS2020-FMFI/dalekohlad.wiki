@@ -14,7 +14,7 @@
 
 ### Agenda:
 0. Riešenie minulých úloh
-* Daniel: finalizácia implementácie blokov Target a Axis
+* Daniel: finalizácia implementácie blokov Target a Axis; refaktorizácia Axis and Target
 * Vladislav: vylepsenie modulu komunikacia: https://github.com/TIS2020-FMFI/dalekohlad/pull/47
 * Miloš: testovacie scenáre
 * Andrej: implementácia tlačidla Enter - potvrdenie vstupu; filterwheel - colors
