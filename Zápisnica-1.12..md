@@ -16,8 +16,8 @@
 0. Riešenie minulých úloh
 * Daniel: finalizácia implementácie blokov Target a Axis
 * Vladislav: vylepsenie modulu komunikacia: https://github.com/TIS2020-FMFI/dalekohlad/pull/47
-* Miloš:testovacie scenáre
-* Andrej:
+* Miloš: testovacie scenáre
+* Andrej: implementácia tlačidla Enter - potvrdenie vstupu; filterwheel - colors
 
 1. Funkcia GoTo
 * v aplikácii sa na starej kontrolnej jednotke používala funkcia GoTo s 2 vstupnými hodnotami a to typu double
