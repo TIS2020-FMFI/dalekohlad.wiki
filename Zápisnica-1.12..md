@@ -39,7 +39,7 @@
 
 5. Rozdelenie úloh
 * Daniel: Implementácia modulu Graphics (smerovanie kupoly a dalekhladu + sklon nad horizontom); Refaktorovanie Axis and Target 
-* Vladislav: Refaktorizacia
+* Vladislav: Refaktorizacia + namiesto opatovneho pokusu o odoslanie vyhod chybu
 * Miloš: Implementácia modulu Others a refaktorizácia už spraveného
 * Andrej: pokračovanie v moduloch camera, dome, fw
 
