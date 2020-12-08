@@ -29,7 +29,8 @@
 *
 
 3. To do list
-*
+* Kurzor na vsetky buttony dorobit
+* pridat Add operations
 
 4. Rozdelenie úloh
 * Daniel: 
