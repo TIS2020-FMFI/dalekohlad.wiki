@@ -26,14 +26,14 @@
 * "Čo sa týka tlačidla Correction (ďalekohľad), v Emulátore sa nám nepodarilo nájsť informáciu (resp. kód), ktorý by spustil korekciu. Je možné, že tam chýba? Poprípade, ak sme si ho nevšimli, viete nám poradiť, pod akým "názvom" ho hľadať?" -> Je to “case(84)” v metóde receive_respond. 84 je ASCII hodnota klávesy “T”.
 
 2. Refaktor modulov - pridanie funkcionality Operations
-*
+* budu sa posielat spravy z backendu a tie sa budu zobrazovat v okienku (bloku) operations
 
 3. To do list
 * Kurzor na vsetky buttony dorobit
 * pridat Add operations
 
 4. Rozdelenie úloh
-* Daniel: 
+* Daniel: ***po stretnutí
 * Vladislav: 
 * Miloš: Implementácia schedulera, bug fix
 * Andrej: refaktorizácia, graficke úpravy v okne shortcuts
