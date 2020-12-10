@@ -14,7 +14,7 @@
 ### Riešenie:
 0. Riešenie minulých úloh
 * Daniel: Dokončenie graphics; refaktorizácia kódu; menšie úpravy screen-layout, etc...
-* Vladislav: 
+* Vladislav: Uprava Communication a oprava bugov
 * Miloš:  Implementácia modulu Others
 * Andrej: stylesheet, malé opravy 
 
