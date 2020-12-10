@@ -16,7 +16,7 @@
 * Daniel: Dokončenie graphics; refaktorizácia kódu; menšie úpravy screen-layout, etc...
 * Vladislav: 
 * Miloš:  Implementácia modulu Others
-* Andrej: 
+* Andrej: stylesheet, malé opravy 
 
 1. Odpovede od zadávateľov na otázky
 * "Z poslaného súboru Backend_Time.txt neviem zistiť, pod akým ID v JSONe sú uložené leapsec, p a T. Napr. UTC time je podľa emulátora posielané s id "TIMEUTC". Niečo podobné potrebujem pre tieto premenné. Vieme to nájsť, prípadne doplniť?" -> V pôvodnom priečinku s emulátorom, v hlavnom súbore, v metóde, kde sa do JSONu vkladajú hodnoty, nájdete “TIMEUT1UTC”, kde sa tieto hodnoty posielajú všetky naraz.
@@ -36,4 +36,4 @@
 * Daniel: 
 * Vladislav: 
 * Miloš: Implementácia schedulera, bug fix
-* Andrej: 
+* Andrej: refaktorizácia, graficke úpravy v okne shortcuts
