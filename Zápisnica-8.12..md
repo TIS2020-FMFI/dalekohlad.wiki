@@ -15,7 +15,7 @@
 0. Riešenie minulých úloh
 * Daniel: Dokončenie graphics; refaktorizácia kódu; menšie úpravy screen-layout, etc...
 * Vladislav: 
-* Miloš: 
+* Miloš:  Implementácia modulu Others
 * Andrej: 
 
 1. Odpovede od zadávateľov na otázky
@@ -35,5 +35,5 @@
 4. Rozdelenie úloh
 * Daniel: 
 * Vladislav: 
-* Miloš: 
+* Miloš: Implementácia schedulera, bug fix
 * Andrej: 
