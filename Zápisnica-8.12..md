@@ -34,6 +34,6 @@
 
 4. Rozdelenie úloh
 * Daniel: ***po stretnutí
-* Vladislav: 
+* Vladislav: Riesenie problemov s komunikaciou
 * Miloš: Implementácia schedulera, bug fix
 * Andrej: refaktorizácia, graficke úpravy v okne shortcuts
