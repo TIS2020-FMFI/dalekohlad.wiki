@@ -13,7 +13,7 @@
 
 ### Riešenie:
 0. Riešenie minulých úloh
-* Daniel: 
+* Daniel: Dokončenie graphics; refaktorizácia kódu; menšie úpravy screen-layout, etc...
 * Vladislav: 
 * Miloš: 
 * Andrej: 
